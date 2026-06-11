@@ -1,0 +1,20 @@
+{
+  "keywords": [
+    "steel wire heat treatment",
+    "wire drawing process",
+    "thermomechanical processing steel",
+    "steel wire properties",
+    "austenite transformation",
+    "pearlite formation",
+    "martensitic transformation",
+    "strength ductility wire",
+    "annealing steel wire",
+    "cold drawing steel"
+  ],
+  "max_results_per_keyword": 5,
+  "sources": [
+    "arxiv",
+    "pubmed",
+    "sciencedirect_free"
+  ]
+}
